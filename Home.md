@@ -4,10 +4,10 @@ Welcome to the corpus-baudelaire wiki!
 div type="poem" @n
 
 head
-    * title
+* title
 
 line group @type="stanza/quatrain/etc" @n
-    * line @n 
+* line @n 
 
 ## PoemList - Assignments
 Next Meeting June 5th - 3PM - Bandy Center
