@@ -10,6 +10,11 @@ line group @type="stanza/quatrain/etc" @n
 * line @n 
 
 ## PoemList - Assignments
+Assignments made on June 5th for the next meeting
+Ed: LE REVENANT to TRISTESSE DE LA LUNE
+Ramona: CHANSON D'APRES-MIDI to A UNE DAME CREOLE
+Todd: L'IRREPARABLE to CHANT D'AUTOMNE
+Zora: Le Flacon to LE BEAU NAVIRE (excluding Le Chat)
 
 Next Meeting June 5th - 3PM - Bandy Center
 
