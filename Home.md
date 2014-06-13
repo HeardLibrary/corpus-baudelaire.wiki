@@ -15,6 +15,7 @@ line group @type="stanza/quatrain/etc" @n
 Ed: LE REVENANT to TRISTESSE DE LA LUNE
 
 Ramona: CHANSON D'APRES-MIDI to A UNE DAME CREOLE
+(Added missing poem FRANCISCAE MEAE LAUDES before A UNE DAME CREOLE)
 
 Todd: L'IRREPARABLE to CHANT D'AUTOMNE
 
