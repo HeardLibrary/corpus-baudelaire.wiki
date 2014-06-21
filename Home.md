@@ -1,13 +1,6 @@
 Welcome to the corpus-baudelaire wiki!
-## First Iteration: What to mark-up
-
-div type="poem" @n
-
-head
-* title
-
-line group @type="stanza/quatrain/etc" @n
-* line @n 
+## Next Meeting
+* 
 
 ## PoemList - Assignments
 ###Assignments made on June 5th for the next meeting
