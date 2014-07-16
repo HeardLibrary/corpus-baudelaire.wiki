@@ -14,8 +14,10 @@
 # git workflow
 an example workflow that may reduce conflicts between forks and master. keeps history in order.
 * fork
+* clone
+* pull most recent changes from upstream into fork - use GitHub browser interface - compare 
 * branch
 * work on branch
-* rebase fork with current changes in master
+* pull most recent changes from upstream
 * merge fork and branch
 * pull request to merge fork and master
