@@ -1,10 +1,21 @@
 Welcome to the corpus-baudelaire wiki!
 ## Next Meeting
-* July 16, 2014
+* July , 2014
   * 3-4PM
   * Furman 003
 
 ## PoemList - Assignments
+###Assignments made on July 16th for the next meeting
+Ramona: 
+
+Todd: 
+
+Zora: 
+
+Cliff:
+
+Ed:
+
 ###Assignments made on June 5th for the next meeting
 
 Ed: LE REVENANT to TRISTESSE DE LA LUNE
