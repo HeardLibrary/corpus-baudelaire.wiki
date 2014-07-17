@@ -1,20 +1,22 @@
 Welcome to the corpus-baudelaire wiki!
 ## Next Meeting
-* July , 2014
-  * 3-4PM
+* July 30, 2014
+  * 1 - 2:30pm
   * Furman 003
 
 ## PoemList - Assignments
 ###Assignments made on July 16th for the next meeting
-Ramona: 
+Ramona: LES CHATS to LA MUSIQUE
 
-Todd: 
+Deborah: SEPULTURE D'UN POETE MAUDIT to LA CLOCHE FELEE
 
-Zora: 
+Todd: SPLEEN to ALCHIMIE DE LA DOULEUR
 
-Cliff:
+Zora: LA PRIERE D'UN PAÏEN to L'IMPREVU
 
-Ed:
+Cliff: L'EXAMEN DE MINUIT to L'AVERTISSEUR
+
+Ed: A UNE MALABARAISE to HYMNE
 
 ###Assignments made on June 5th for the next meeting
 
