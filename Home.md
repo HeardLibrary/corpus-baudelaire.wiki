@@ -18,6 +18,8 @@ Cliff: L'EXAMEN DE MINUIT to L'AVERTISSEUR
 
 Ed: A UNE MALABARAISE to HYMNE
 
+Chris: LE REBELLE to LE COUCHER DU SOLEIL ROMANTIQUE
+
 ###Assignments made on June 5th for the next meeting
 
 Ed: LE REVENANT to TRISTESSE DE LA LUNE
