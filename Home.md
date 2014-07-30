@@ -1,10 +1,26 @@
 Welcome to the corpus-baudelaire wiki!
 ## Next Meeting
-* July 30, 2014
-  * 1 - 2:30pm
-  * Furman 003
+* August 13, 2014
+  * 1 - 3 pm
+  * Central Library 800BB
 
 ## PoemList - Assignments
+
+###Assignments made on July 30th for the August 13th meeting
+Deborah:  LE GOUFFRE to  RECUEILLEMENT
+
+Ramona:  L'HEAUTONTIMOROUMENOS to L'IRREMEDIABLE 
+
+Zora:  L'HORLOGE  to  LA LUNE OFFENSEE 
+
+Ed: A UNE MENDIANTE ROUSSE to LES SEPT VIEILLARDS 
+
+Cliff:  LES PETITES VIEILLES to LE CREPUSCULE DU SOIR 
+
+Todd: LE JEU to  L'AMOUR DU MENSONGE 
+
+Chris: CII to BRUMES ET PLUIES 
+
 ###Assignments made on July 16th for the next meeting
 Ramona: LES CHATS to LA MUSIQUE
 
