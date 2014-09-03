@@ -1,4 +1,4 @@
-Here is an example of the first iteration of markup being applied to the Fleur Du Mal text.
+Here is an example of the first iteration of markup being applied to the Fleurs Du Mal text.
 
 ```xml
 <!-- Requisite XML information. Encoding, namespace, and schemaa info.  -->
@@ -152,8 +152,8 @@ Online Distributed Proofreading Team.</p>
 <!-- TEI header ends, text section begins... -->
 <text>
 <body>
-<!-- Here's what this poem looked like in the source before markup:  
 
+<!-- Here's what this poem looked like in the source before markup:  
 <div>
 <p> LA PRIERE D'UN PAÏEN </p>
 <p/>
