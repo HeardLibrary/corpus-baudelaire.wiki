@@ -1,9 +1,9 @@
 ## New Poem Assignments 9/5/14
-Teresa: L'Ame du Vin and Le Vin des Chiffonniers
-Raquelle: Le Vin de L'Assassin and Le Vin du Solitaire
-Tim: Le Vin des Amants and Une Martyre
-Rebecca:  Femmes Damnees (comme une betail pensif) and Les Deux bonnes soeurs
-Steve: Allegorie and Un Voyage a Cythere
+* Teresa: L'Ame du Vin and Le Vin des Chiffonniers
+* Raquelle: Le Vin de L'Assassin and Le Vin du Solitaire
+* Tim: Le Vin des Amants and Une Martyre
+* Rebecca:  Femmes Damnees (comme une betail pensif) and Les Deux bonnes soeurs
+* Steve: Allegorie and Un Voyage a Cythere
 
 
 Welcome to the corpus-baudelaire wiki!
