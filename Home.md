@@ -4,6 +4,8 @@
 * Tim: Le Vin des Amants and Une Martyre
 * Rebecca:  Femmes Damnees (comme une betail pensif) and Les Deux bonnes soeurs
 * Steve: Allegorie and Un Voyage a Cythere
+* Zora:  Abel et Cain and Les Litanies de Satan
+* Todd:  Priere and La Mort des Amants
 
 
 Welcome to the corpus-baudelaire wiki!
