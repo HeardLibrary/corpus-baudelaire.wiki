@@ -7,6 +7,7 @@
 * Zora: Femmes damnées: Delphine et Hippolyte 
 * Ed: Le Lethe; A celle qui est trop gaie
 * Ramona: Les bijoux; Les métamorphoses du vampire  
+* Lynn: Correspondances; _J'aime le souvenir de ces epoques nues_
 
 ## New Poem Assignments 9/5/14
 * Teresa: L'Ame du Vin and Le Vin des Chiffonniers
