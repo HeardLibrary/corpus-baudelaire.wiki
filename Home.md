@@ -1,3 +1,13 @@
+## New Poem Assignments 10/3/14
+
+* Todd: Le voyage
+* Teresa: La Mort des Pauvres; La Mort de l'artiste
+* Raquelle: La Fin de la journée; Le Rêve d'un curieux
+* Tim: Lesbos 
+* Zora: Femmes damnées: Delphine et Hippolyte 
+* Ed: Le Lethe; A celle qui est trop gaie
+* Ramona: Les bijoux; Les métamorphoses du vampire  
+
 ## New Poem Assignments 9/5/14
 * Teresa: L'Ame du Vin and Le Vin des Chiffonniers
 * Raquelle: Le Vin de L'Assassin and Le Vin du Solitaire
