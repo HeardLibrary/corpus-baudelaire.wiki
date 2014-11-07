@@ -1,3 +1,19 @@
+
+## New Poem Assignments 11/7/14
+
+* Todd:  La Muse Malade
+*Sophia: Le Mauvais Moine
+*Derek: Le Guignon
+*Teresa: La Geante
+*Raquelle: Parfun exotique
+*Tim: Avec ses vetements ondoyants et nacres
+*Steve: Une nuit que j'etais pres d'une Juive
+*Zora: Je te donne ces versa fin que si mon nom
+*Ed:  Le Flambeau Vivant
+*Rebecca: Reversibilite
+*Lynn:  L'Aube spirituelle
+*Harmonie du soir
+
 ## New Poem Assignments 10/3/14
 
 * Todd: Le voyage
