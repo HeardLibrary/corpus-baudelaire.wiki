@@ -12,6 +12,7 @@
 * Rebecca: Reversibilite 
 * Lynn:  L'Aube spirituelle 
 * Ramona: Harmonie du soir 
+* Deborah: Ciel brouille
 
 ## New Poem Assignments 10/3/14
 
