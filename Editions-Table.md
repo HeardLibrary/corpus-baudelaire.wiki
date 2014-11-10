@@ -87,7 +87,7 @@ Divisions such as Spleen et Ideal are from our Project Gutenberg version and do 
 | 74     | 52   | 83   | 0    | 105  | L'HEAUTONTIMOROUMENOS                                                 | 052-083-000-105 |   |
 | 75     | 64   | 84   | 0    | 106  | L'IRREMEDIABLE                                                        | 064-084-000-106 |   |
 | 76     | 0    | 85   | 0    | 107  | L'HORLOGE                                                             | 000-085-000-107 |   |
-| 77     |      |      |      |      | TABLEAUX PARISIENS                                                    | ---             |   |
+| 77     |      |      |      |      | **TABLEAUX PARISIENS**                                                    | ---             |   |
 | 78     | 2    | 87   | 0    | 109  | LE SOLEIL                                                             | 002-087-000-109 |   |
 | 79     | 0    | 0    | 0    | 111  | LA LUNE OFFENSEE                                                      | 000-000-000-111 |   |
 | 80     | 65   | 88   | 0    | 112  | A UNE MENDIANTE ROUSSE                                                | 065-088-000-112 |   |
@@ -102,35 +102,35 @@ Divisions such as Spleen et Ideal are from our Project Gutenberg version and do 
 | 89     | 70   | 99   | 0    | 123  | CII Je n'ai pas oublié, voisine   de la ville (untitled)              | 070-099-000-123 |   |
 | 90     | 69   | 100  | 0    | 124  | CIII La servante au grand coeur   dont vous étiez jalousie (untitled) | 069-100-000-124 |   |
 | 91     | 63   | 101  | 0    | 125  | BRUMES ET PLUIES                                                      | 063-101-000-125 |   |
-| 92     |      |      |      |      | LE VIN                                                                | ---             |   |
+| 92     |      |      |      |      | **LE VIN**                                                                | ---             |   |
 | 93     | 93   | 104  | 0    | 128  | L'AME DU VIN                                                          | 093-104-000-128 |   |
 | 94     | 94   | 105  | 0    | 129  | LE VIN DES CHIFFONNIERS                                               | 094-105-000-129 |   |
 | 95     | 95   | 106  | 0    | 130  | LE VIN DE L'ASSASSIN                                                  | 095-106-000-130 |   |
 | 96     | 96   | 107  | 0    | 131  | LE VIN DU SOLITAIRE                                                   | 096-107-000-131 |   |
 | 97     | 97   | 108  | 0    | 132  | LE VIN DES AMANTS                                                     | 097-108-000-132 |   |
-| 98     |      |      |      |      | FLEUR DU MAL                                                          | ---             |   |
+| 98     |      |      |      |      | **FLEUR DU MAL**                                                          | ---             |   |
 | 99     | 79   | 110  | 0    | 135  | UNE MARTYRE                                                           | 079-110-000-135 |   |
 | 100    | 82   | 111  | 0    | 136  | FEMMES DAMNEES (Comme un bétail   pensif)                             | 082-111-000-136 |   |
 | 101    | 83   | 112  | 0    | 137  | LES DEUX BONNES SOEURS                                                | 083-112-000-137 |   |
 | 102    | 85   | 114  | 0    | 139  | ALLEGORIE                                                             | 085-114-000-139 |   |
 | 103    | 88   | 116  | 0    | 141  | UN VOYAGE A CYTHERE                                                   | 088-116-000-141 |   |
-| 104    |      |      |      |      | **RÉVOLTE **                                                          | ---             |   |
+| 104    |      |      |      |      | **RÉVOLTE**                                                          | ---             |   |
 | 105    | 91   | 119  | 0    | 144  | ABEL ET CAÏN                                                          | 091-119-000-144 |   |
 | 106    | 92   | 120  | 0    | 145  | LES LITANIES DE SATAN                                                 | 092-120-000-145 |   |
-| 107    |      |      |      |      | PRIÈRE                                                                | ---             |   |
-| 108    |      |      |      |      | LA MORT                                                               | ---             |   |
+| 107    |      |      |      |      | ???PRIÈRE???                                                                | ---             |   |
+| 108    |      |      |      |      | **LA MORT**                                                               | ---             |   |
 | 109    | 98   | 121  | 0    | 146  | LA MORT DES AMANTS                                                    | 098-121-000-146 |   |
 | 110    | 99   | 122  | 0    | 147  | LA MORT DES PAUVRES                                                   | 099-122-000-147 |   |
 | 111    | 0    | 125  | 0    | 150  | LE REVE D'UN CURIEUX                                                  | 000-125-000-150 |   |
 | 112    | 0    | 126  | 0    | 151  | LE VOYAGE                                                             | 000-126-000-151 |   |
-| 113    |      |      |      |      | PIÈCES CONDAMNÉES                                                     | ---             |   |
+| 113    |      |      |      |      | **PIÈCES CONDAMNÉES**                                                     | ---             |   |
 | 114    | 20   | 0    | 6    | 0    | LES BIJOUX                                                            | 020-000-006-000 |   |
 | 115    | 30   | 0    | 4    | 0    | LE LETHE                                                              | 030-000-004-000 |   |
 | 116    | 39   | 0    | 5    | 0    | A CELLE QUI EST TROP GAIE                                             | 039-000-005-000 |   |
 | 117    | 80   | 0    | 2    | 0    | LESBOS                                                                | 080-000-002-000 |   |
 | 118    | 81   | 0    | 3    | 0    | FEMMES DAMNEES (A la pâle   clarté)                                   | 081-000-003-000 |   |
 | 119    | 87   | 0    | 7    | 0    | LES METAMORPHOSES DU VAMPIRE                                          | 087-000-007-000 |   |
-| 120    | 1857 | 1861 | 1866 | 1868 | NOT IN OUR VERSION as of   7/29/2014                                  |                 |   |
+| 120    | 1857 | 1861 | 1866 | 1868 | **NOT IN OUR VERSION as of   7/29/2014**                                  |                 |   |
 | 121    | 4    | 4    | 0    | 4    | Correspondances                                                       | 004-004-000-004 |   |
 | 122    | 5    | 5    | 0    | 5    | J’aime le souvenir de ces   epoques nues                              | 005-005-000-005 |   |
 | 123    | 7    | 7    | 0    | 7    | La Muse malade                                                        | 007-007-000-007 |   |
