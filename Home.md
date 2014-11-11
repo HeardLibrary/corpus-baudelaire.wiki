@@ -13,6 +13,7 @@
 * Lynn:  L'Aube spirituelle 
 * Ramona: Harmonie du soir 
 * Deborah: Ciel brouille
+* Sara: L'Invitation au Voyage
 
 ## New Poem Assignments 10/3/14
 
