@@ -1,3 +1,15 @@
+## New Poem Assignments 12/5/14
+
+* Todd: Moesta et errabunda, Les Hiboux
+* Teresa: Le Crepuscule du matin, Le Tonneau de la haine
+* Raquelle: La Destruction, La Fontaine du sang
+* Zora: La Beatrice, L’Amour et le crane
+* Ed: Le Reniement de saint Pierre, La Mort des artistes
+* Rebecca: Duellum, A une Madone
+* Ramona: Une Gravure fantastique, Obsession 
+* Deborah: Horreur sympathique, Paysage
+* Sara: Les Aveugles, Le Squelette laboureur
+
 ## New Poem Assignments 11/7/14
 
 * Todd:  La Muse Malade
