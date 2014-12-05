@@ -7,8 +7,7 @@
 * Ed: Le Reniement de saint Pierre, La Mort des artistes
 * Rebecca: Duellum, A une Madone
 * Ramona: Une Gravure fantastique, Obsession 
-* Deborah: Horreur sympathique, Paysage
-* Sara: Les Aveugles, Le Squelette laboureur
+* Sara: Horreur sympathique, Paysage
 
 ## New Poem Assignments 11/7/14
 
