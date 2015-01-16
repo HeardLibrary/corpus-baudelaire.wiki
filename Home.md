@@ -1,3 +1,14 @@
+## New Poem Assignments 1/16/15\
+
+* Todd: Les Aveugles and Le Squelette labourer
+* Zora: Reve parisien, La Fin de la journee, and A Theodore de Banville
+* Ed: Vers pour le portrait d'Honore Daumier, Le Calumet de paix, imite de Longfellow, and Les Yeux de Berthe
+* Tim: La Rancon, Bien loin d'ici, and Sur le Tasse en prison d'Eugene Delacroix
+* Steve: Lola de Valence, Epigaphe pour un livre condamne, and Les Promesses d'un visage
+* Cliff: Le Monstre,  and Sur les Debuts d'Amina Boschetti
+* Rebecca:  A M. Eugene Fromentin and Un Cabaret folatre
+* Ramona: Au Lecteur and (come up with checklist for next meeting)
+
 ## New Poem Assignments 12/5/14
 
 * Todd: Moesta et errabunda, Les Hiboux
