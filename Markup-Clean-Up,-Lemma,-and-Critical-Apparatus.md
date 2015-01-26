@@ -21,4 +21,7 @@
 
 
 # Lemma #
+* Find the lemma edition (see editions folder) in which your poem was first published
+* Bring the text of your poem in line with the text of the lemma edition.
+    * Also review capitalization, punctuation, accents, and spelling
 # Critical Apparatus #
