@@ -200,7 +200,7 @@ is a specific type like 'sonnet'. -->
 Add head and title element -->
 
 <head>
-<title>LA PRIERE D'UN PAÏEN</title>
+<title type="main">LA PRIERE D'UN PAÏEN</title>
 </head>
 
 <!-- Add lg element with type, subtype, and n attributes 
