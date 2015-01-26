@@ -6,11 +6,12 @@
    <div type="poem" subtype="if applicable">
 ```
 * Title in head should follow the following structure
-   <head>
+```  
+  <head>
       <title type="main"></title>
       <title type="sub"></title>
    </head>
-
+```
    <lg type="stanza" subtype="quatrain/etc" n="">
       <l n=""></l>
    </lg>
