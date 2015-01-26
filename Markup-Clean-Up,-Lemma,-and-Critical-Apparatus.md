@@ -21,8 +21,11 @@
 
 
 # Lemma #
-* Find the lemma edition (see editions folder) in which your poem was first published
+* Find the lemma edition (see editions folder) in which your poem was first published.
 * Bring the text of your poem in line with the text of the lemma edition.
-    * Also review capitalization, punctuation, accents, and spelling
+    * Also review capitalization, punctuation, accents, and spelling.
 
 # Critical Apparatus #
+* Identify all editions that contain your poem, lemma and subsequent editions (see editions folder for copies of texts).
+* Compare all published versions of your poem and identify any differences.
+    * In addition to the text, also review capitalization, punctuation, accents and spelling.
