@@ -13,6 +13,7 @@
    </head>
 ```
 *For line groups and lines
+```
    <lg type="stanza" subtype="quatrain/etc" n="">
       <l n=""></l>
    </lg>
