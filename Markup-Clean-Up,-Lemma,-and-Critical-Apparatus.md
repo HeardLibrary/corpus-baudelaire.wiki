@@ -1,4 +1,5 @@
 # Markup Clean Up
+* Verify that File name and idno are correct.
 * Remove all encoding related to meter and rhyme
 * In teiHeader - Title of poem should be in all caps
 * Div, remove and poem number and follow the following structure
