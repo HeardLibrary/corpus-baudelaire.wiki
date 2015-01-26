@@ -2,11 +2,11 @@
 * Verify that File name and idno are correct.
 * Remove all encoding related to meter and rhyme
 * In teiHeader - Title of poem should be in all caps
-* Div, remove and poem number and follow the following structure
+* Div, remove poem number (if any) and use the following structure
 ```
    <div type="poem" subtype="if applicable">
 ```
-* Title in head should follow the following structure
+* Title in head should use the following structure
 ```  
   <head>
       <title type="main"></title>
