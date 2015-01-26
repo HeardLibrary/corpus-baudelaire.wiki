@@ -12,7 +12,7 @@
       <title type="sub">Use this for a subtitle/dedication</title>
    </head>
 ```
-*For line groups and lines
+* For line groups and lines
 ```
    <lg type="stanza" subtype="quatrain/etc" n="">
       <l n=""></l>
