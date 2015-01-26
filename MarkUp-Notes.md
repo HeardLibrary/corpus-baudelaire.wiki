@@ -3,7 +3,7 @@ example poem structure
 ```
 <div type="poem" subtype="" n="">
    <head>
-      <title></title>
+      <title type="main"></title>
    </head>
 
    <lg type="stanza/quatrain/etc" n="">
@@ -17,7 +17,7 @@ I think we should hold off numbering the poems until we figure out what edition 
 ```
 <div type="poem" subtype="">
      <head>
-          <title></title>
+          <title type="main"></title>
           <title type="sub">Use when there's a subtitle</title>
      </head>
      <lg type="stanza/quatrain/etc" n="">
