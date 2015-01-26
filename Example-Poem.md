@@ -1,3 +1,24 @@
+Here is a rough outline of the markup we are applying to the Fleurs Du Mal poems:
+
+```xml
+<TEI>
+<teiHeader></teiHeader>
+<text>
+<body>
+<div type="poem" subtype="sonnet or other poem type">
+     <head>
+          <title type="main">TITLE OF THE POEM</title>
+          <title type="sub">Use when there's a subtitle or dedication</title>
+     </head>
+     <lg type="stanza" subtype="quatrain/etc" n="">
+          <l n=""></l>
+     </lg>
+</div>
+</body>
+</text>
+</TEI>
+```
+
 Here is an example of the first iteration of markup being applied to the Fleurs Du Mal text.
 
 ```xml
