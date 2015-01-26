@@ -1,5 +1,5 @@
 # Markup Clean Up
-* Remove all coding related to meter and rhyme
+* Remove all encoding related to meter and rhyme
 * In teiHeader - Title of poem should be in all caps
 * Div, remove and poem number and follow the following structure
 ```
