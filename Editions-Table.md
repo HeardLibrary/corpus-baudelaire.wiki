@@ -147,7 +147,7 @@ Divisions such as Spleen et Ideal are from our Project Gutenberg version and do 
 | 46   | 50   | 0    | 51   | Ciel brouille                                                         | FDM-046-050-000-051 |
 | 49   | 53   | 0    | 54   | L’Invitation au voyage                                                | FDM-049-053-000-054 |
 | 55   | 62   | 0    | 64   | Moesta et errabunda                                                   | FDM-055-062-000-064 |
-| 0    | 67   | 0    | 69   | Les Hiboux                                                            | FDM-000-067-000-069 |
+| 57    | 67   | 0    | 69   | Les Hiboux                                                            | FDM-000-067-000-069 |
 | 68   | 103  | 0    | 127  | Le Crepuscule du matin                                                | FDM-068-103-000-127 |
 | 71   | 73   | 0    | 75   | Le Tonneau de la haine                                                | FDM-071-073-000-075 |
 | 78   | 109  | 0    | 134  | La Destruction                                                        | FDM-078-109-000-134 |
