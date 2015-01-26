@@ -117,7 +117,6 @@ Divisions such as Spleen et Ideal are from our Project Gutenberg version and do 
 |      |      |      |      | **RÉVOLTE **                                                          |                     |
 | 91   | 119  | 0    | 144  | ABEL ET CAÏN                                                          | FDM-091-119-000-144 |
 | 92   | 120  | 0    | 145  | LES LITANIES DE SATAN                                                 | FDM-092-120-000-145 |
-|      |      |      |      | ???PRIÈRE???                                                          |                     |
 |      |      |      |      | **LA MORT**                                                           |                     |
 | 98   | 121  | 0    | 146  | LA MORT DES AMANTS                                                    | FDM-098-121-000-146 |
 | 99   | 122  | 0    | 147  | LA MORT DES PAUVRES                                                   | FDM-099-122-000-147 |
