@@ -32,7 +32,7 @@ Changes to encoding in the ```<resp>``` element, where "Encoded by" will be repl
 ```
 <respStmt>
           <resp>Basic Markup</resp>
-          <name xml:id="VUCB">Vandebilt University Corpus-Baudelaire(VUCB) TEAM</name>
+          <name xml:id="Insert XML ID">Insert Name Here</name>
 </respStmt>
 ```
 Special language will also be use for encoders working on the critical apparatus and peer review.  See below
@@ -57,7 +57,18 @@ Special language will also be use for encoders working on the critical apparatus
 ```
 <respStmt>
           <resp>Critical Apparatus</resp>
-          <name xml:id="VUCB">Vandebilt University Corpus-Baudelaire(VUCB) TEAM</name>
+          <name xml:id="Insert XML ID">Insert Name Here</name>
 </respStmt>
 ```
 # Peer Review #
+* Once the Critical Apparatus has been completed the poem is must go through a peer review process before being declared done.
+* The person responsible for encoding the critical apparatus for a given poem cannot be responsible for reviewing the same poem.  The peer review must be done by a second party.
+* The reviewer is responsible for verifying the accuracy of the contents of the TEI header, the basic poem markup and the encoding of the critical apparatus.
+* The reviewer must add a ```<respStmt>``` element to TEI header.  Note contents of ```<resp>``` element.  See following example:
+
+```
+<respStmt>
+          <resp>Review</resp>
+          <name xml:id="Insert XML ID">Insert Name Here</name>
+</respStmt>
+```
