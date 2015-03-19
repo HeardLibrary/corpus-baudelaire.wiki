@@ -1,3 +1,6 @@
+## Future Poem Assignments
+
+Poems will no longer be formally assigned.  Visit the Trello Board to claim a poem:  [Trello Board - FDM - Markup](https://trello.com/b/C6fMMM0P/fdm-markup)
 ## New Poem Assignments 1/16/15\
 
 * Todd: Les Aveugles and Le Squelette labourer
