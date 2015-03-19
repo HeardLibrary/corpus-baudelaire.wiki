@@ -19,6 +19,23 @@
       <l n=""></l>
    </lg>
 ```
+* Update language in the respStmt in the TEI Header 
+Previous
+```
+<respStmt>
+          <resp>Encoded by</resp>
+          <name xml:id="VUCB">Vandebilt University Corpus-Baudelaire(VUCB) TEAM</name>
+</respStmt>
+```
+Changes to encoding in the ```<resp>``` element, where "Encoded by" will be replaced by "Basic Markup" so that the updated ```<respStmt>``` will read as follows
+```
+<respStmt>
+          <resp>Basic Markup</resp>
+          <name xml:id="VUCB">Vandebilt University Corpus-Baudelaire(VUCB) TEAM</name>
+</respStmt>
+```
+Special language will also be use for encoders working on the critical apparatus and peer review.  See below
+
 
 
 # Lemma #
