@@ -19,23 +19,23 @@
       <l n=""></l>
    </lg>
 ```
-* Update language in the respStmt in the TEI Header 
+* Update wording in the ``<resp>``` elemnt of ```<respStmt>``` in the TEI Header 
 
-Language Previously Used
+Wording Previously Used
 ```
 <respStmt>
           <resp>Encoded by</resp>
           <name xml:id="VUCB">Vandebilt University Corpus-Baudelaire(VUCB) TEAM</name>
 </respStmt>
 ```
-Changes to encoding in the ```<resp>``` element, where "Encoded by" will be replaced by "Basic Markup" so that the updated ```<respStmt>``` will read as follows
+Changes to wording in the ```<resp>``` element, where "Encoded by" will be replaced by "Basic Markup" so that the updated ```<respStmt>``` will read as follows
 ```
 <respStmt>
           <resp>Basic Markup</resp>
           <name xml:id="Insert XML ID">Insert Name Here</name>
 </respStmt>
 ```
-Special language will also be use for encoders working on the critical apparatus and peer review.  See below
+Special wording will also be use for encoders working on the critical apparatus and peer review.  See below
 
 
 
