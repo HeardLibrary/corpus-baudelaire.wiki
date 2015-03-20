@@ -43,7 +43,8 @@ Special wording will also be use for encoders working on the critical apparatus 
 * Find the lemma edition (see editions folder) in which your poem was first published.
 * Bring the text of your poem in line with the text of the lemma edition.
     * Also review capitalization, punctuation, accents, and spelling.
-* Special characters - You will need to replicate an special characters included in the lemma text.  This could range from an em dash (—) to typographical ligatures such as œ for oe in words like œil. Those working on Windows machines can use the character map to insert these characters, and something similar exists for Mac users.  An alternate resource for special characters is available here:  [http://copypastecharacter.com/all-characters](http://copypastecharacter.com/all-characters)
+* Working with Special characters - 
+     *You will need to replicate an special characters included in the lemma text.  This could range from an em dash (—) to typographical ligatures such as œ for oe in words like œil. Those working on Windows machines can use the character map to insert these characters, and something similar exists for Mac users.  An alternate resource for special characters is available here:  [http://copypastecharacter.com/all-characters](http://copypastecharacter.com/all-characters)
 
 
 # Critical Apparatus #
