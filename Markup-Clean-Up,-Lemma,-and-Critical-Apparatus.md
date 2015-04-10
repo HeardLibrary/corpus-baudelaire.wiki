@@ -37,6 +37,9 @@ Changes to wording in the ```<resp>``` element, where "Encoded by" will be repla
 ```
 Special wording will also be use for encoders working on the critical apparatus and peer review.  See below
 
+* Markup for Poems with Multiple part
+
+
 
 
 # Lemma #
