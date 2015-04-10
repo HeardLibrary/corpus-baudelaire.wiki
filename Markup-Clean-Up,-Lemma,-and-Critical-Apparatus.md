@@ -91,7 +91,7 @@ Note the use of the **ref** attribute in the ```<name>``` element of the second 
 **Special circumstances regarding the ```<respStmt>``` element.**
 If an encoder is responsible for the Basic Markup and/or Critical Apparatus *and* the Review the ```<respStmt>``` should appear as follows:
 ```
-<respStmt>
+                <respStmt>
                     <resp>Basic Markup</resp>
                     <name xml:id="RVR">Ramona V. Romero</name>
                 </respStmt>
@@ -99,7 +99,7 @@ If an encoder is responsible for the Basic Markup and/or Critical Apparatus *and
                     <resp>Critical Apparatus</resp>
                     <name ref="#RVR">Ramona V. Romero</name>
                 </respStmt>
-<respStmt>
+                <respStmt>
                     <resp>Review</resp>
                     <name ref="#RVR">Ramona V. Romero</name>
                 </respStmt>
