@@ -61,6 +61,21 @@ Special wording will also be use for encoders working on the critical apparatus 
           <name xml:id="Insert XML ID">Insert Name Here</name>
 </respStmt>
 ```
+**Special circumstances regarding the ```<respStmt>``` element.**
+If an encoder is responsible for the Basic Markup *and* the Critical Apparatus the ```<respStmt>``` should appear as follows:
+```
+<respStmt>
+                    <resp>Basic Markup</resp>
+                    <name xml:id="RVR">Ramona V. Romero</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Critical Apparatus</resp>
+                    <name ref="#RVR">Ramona V. Romero</name>
+                </respStmt>
+```
+Note the use of the **ref** attribute in the ```<name>``` element of the second ```<respStmt>```
+
+
 # Peer Review #
 * Once the Critical Apparatus has been completed the poem is must go through a peer review process before being declared done.
 * The person responsible for encoding the critical apparatus for a given poem cannot be responsible for reviewing the same poem.  The peer review must be done by a second party.
