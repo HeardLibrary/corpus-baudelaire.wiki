@@ -88,3 +88,20 @@ Note the use of the **ref** attribute in the ```<name>``` element of the second 
           <name xml:id="Insert XML ID">Insert Name Here</name>
 </respStmt>
 ```
+**Special circumstances regarding the ```<respStmt>``` element.**
+If an encoder is responsible for the Basic Markup and/or Critical Apparatus *and* the Review the ```<respStmt>``` should appear as follows:
+```
+<respStmt>
+                    <resp>Basic Markup</resp>
+                    <name xml:id="RVR">Ramona V. Romero</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Critical Apparatus</resp>
+                    <name ref="#RVR">Ramona V. Romero</name>
+                </respStmt>
+<respStmt>
+                    <resp>Review</resp>
+                    <name ref="#RVR">Ramona V. Romero</name>
+                </respStmt>
+```
+Note the use of the **ref** attribute in the ```<name>``` element of the second and third ```<respStmt>```
