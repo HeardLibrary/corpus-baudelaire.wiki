@@ -55,7 +55,7 @@ Special wording will also be use for encoders working on the critical apparatus 
 * Compare all published versions of your poem and identify any differences.
     * In addition to the text, also review capitalization, punctuation, accents and spelling.
 * Make updates to the witnesses in the TEI header
-    * All editions of the Fleurs du Mals are represented in the header as witnesses (there are five represented). For any edition in which your poem does not appear, **delete** the corresponding witness. To clarify, only editions in which your poem has appeared should be listed as a witness in the TEI header.
+    * All editions of the Fleurs du Mals are represented in the header as witnesses (there are four represented). For any edition in which your poem does not appear, **delete** the corresponding witness. To clarify, only editions in which your poem has appeared should be listed as a witness in the TEI header.
 * Add a ```<respStmt>``` element to TEI header to indicate your role in encoding the critical apparatus.  Note contents of ```<resp>``` element.  See following example:
 
 ```
