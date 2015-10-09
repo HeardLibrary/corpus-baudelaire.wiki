@@ -10,3 +10,5 @@
 When citing the above editions in the critical apparatus the will appear as follows:
 
 ``<lem wit="#U1857">``
+
+Note that the xml:id will be proceeded by a ** #**
