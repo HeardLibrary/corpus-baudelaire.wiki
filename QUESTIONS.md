@@ -9,6 +9,7 @@ Here's a place to list questions ... and answers when they come.
 3. stanza -or- quatrain, tercet, etc
   * create list of values to use?
 4. how do I identify a sonnet? 
+[https://en.wikipedia.org/wiki/Sonnet](https://en.wikipedia.org/wiki/Sonnet)
 5. rhyme scheme? -- _we are going to put this off for a bit._
   * how do we do this?
   * describe scheme at stanza level or poem level?
