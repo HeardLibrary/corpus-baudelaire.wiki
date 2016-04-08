@@ -3,7 +3,7 @@ Here's a place to list questions ... and answers when they come.
 ***
 
 # Questions
-1. div type="poem" subtype="sonett" ?
+1. div type="poem" subtype="sonet" ?
 2. line numbering across stanzas or within stanzas? 1234 5678 or 1234 1234?
   * use numbering across the poem - 1234 5678...
 3. stanza -or- quatrain, tercet, etc
