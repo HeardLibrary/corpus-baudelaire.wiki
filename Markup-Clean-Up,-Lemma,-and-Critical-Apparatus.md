@@ -108,3 +108,20 @@ If an encoder is responsible for the Basic Markup and/or Critical Apparatus *and
                 </respStmt>
 ```
 Note the use of the **ref** attribute in the ```<name>``` element of the second and third ```<respStmt>```
+
+##Peer Review Checklist##
+###Header###
+- Make sure title is in ALL CAPS.
+- Add ```<respStmt>``` for Review.
+- Review witnesses and make sure that any witnesses not relevant to the poem have been deleted.
+- Make sure the ```<idno>``` element matches the file name.
+
+###Body###
+- Review structural features of poem
+    - Each ```<body>``` element should be followed by a ```<div>``` element that encloses the entire poem.
+    - Check numbering of poems and stanzas and lines.
+    - ```<lg>``` elements around stanzas should have attribute ```type="stanza"```, particular types of stanzas should be notes in a subtype attribute.
+    - Review formatting of ```<head>``` and ```<title>``` elements.  Main titles should all include a ```type="main"``` attribute.
+- Review each ```<app>``` element
+    - Look for anything missed by previous coders
+- Be on the watch for invalid code or improperly coded content.
