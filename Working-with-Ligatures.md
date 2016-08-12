@@ -133,7 +133,8 @@ Example:
     </app>chargé d'un pleur involontaire,</l>
 </doc>
 ```
-**Corrected by Sara S.**
+**Corrected Ligatures**
+
 ```<doc doc="/corpus-b/FDM-028-030-000-031.xml">
   <l xmlns="http://www.tei-c.org/ns/1.0" n="2">Du fond du gouffre obscur où mon cœur est tombé.</l>
 </doc>```
