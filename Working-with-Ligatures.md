@@ -8,7 +8,7 @@ Example:
 </choice>
 ``
 
-## List of Ligature Needing Attention
+## List of Ligatures Needing Attention
 
 ```xml
 <doc doc="/corpus-b/FDM-000-000-000-016.xml">
