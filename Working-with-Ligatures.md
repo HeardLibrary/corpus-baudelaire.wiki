@@ -66,9 +66,6 @@ Example:
 <doc doc="/corpus-b/FDM-020-000-006-000.xml">
   <l xmlns="http://www.tei-c.org/ns/1.0" n="1">La très-chère était nue, et, connaissant mon cœur,</l>
 </doc>
-**Corrected by Sara S.**<doc doc="/corpus-b/FDM-028-030-000-031.xml">
-  <l xmlns="http://www.tei-c.org/ns/1.0" n="2">Du fond du gouffre obscur où mon cœur est tombé.</l>
-</doc>
 <doc doc="/corpus-b/FDM-029-031-000-032.xml">
   <l xmlns="http://www.tei-c.org/ns/1.0" n="2">Dans mon cœur plaintif es entrée<app>
       <lem wit="#U1857">,</lem>
@@ -136,3 +133,7 @@ Example:
     </app>chargé d'un pleur involontaire,</l>
 </doc>
 ```
+**Corrected by Sara S.**
+```<doc doc="/corpus-b/FDM-028-030-000-031.xml">
+  <l xmlns="http://www.tei-c.org/ns/1.0" n="2">Du fond du gouffre obscur où mon cœur est tombé.</l>
+</doc>```
